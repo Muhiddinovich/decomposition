@@ -6,7 +6,6 @@ public class Demo {
 		DocumentScanner scanner = new DocumentScanner();
 		Scannable scannable = scanner;
 		Resettable resettable = scanner;
-		scannable.
 	}
 
 }
