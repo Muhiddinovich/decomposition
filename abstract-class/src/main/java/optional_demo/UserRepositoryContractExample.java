@@ -10,7 +10,7 @@ public final class UserRepositoryContractExample {
 
     private final List<User> users = List.of(new User(1, "Ana"), new User(2, "Leo"));
 
-    Optional<User> findById(long id) {
+    private Optional<User> findById(long id) {
 	if (id <= 0) {
 	    throw new IllegalArgumentException("Argument must be positive");
 	}
